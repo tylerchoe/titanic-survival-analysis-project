@@ -1,2 +1,2 @@
 # titanic-survival-analysis-project
-Analyzed survival rates across 891 Titanic passenger records using Python and modeled how passenger class, sex, and age were associated with survival rates using logistic regression in R.
+Used Python to compare survival rates by class and sex across 891 Titanic passenger records and fit a logistic regression model in R to examine how class, sex, and age were associated with survival.
